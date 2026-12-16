@@ -1,0 +1,9 @@
+ZAKARIA FRENCH ACADEMY
+
+Application web progressive (PWA) pour apprendre le français au niveau A1, avec explications bilingues français-arabe.
+
+Fonctionnalités : 10 unités de leçons, vocabulaire, grammaire, dialogues, audio de prononciation via la synthèse vocale du navigateur, quiz, rédaction guidée, lecture et compréhension, progression locale et installation Android.
+
+Installation Android : ouvrez le site dans Chrome, menu ⋮, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+
+La voix audio utilise les voix françaises disponibles sur l'appareil. La progression est conservée localement dans le navigateur.
