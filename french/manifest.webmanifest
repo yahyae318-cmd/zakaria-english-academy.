@@ -1,0 +1,19 @@
+{
+  "name": "Zakaria French Academy",
+  "short_name": "French Academy",
+  "description": "Apprendre le français A1 avec explications en arabe, prononciation et exercices.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#173d68",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
