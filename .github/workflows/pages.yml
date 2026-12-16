@@ -25,6 +25,17 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Validate French Academy JavaScript
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path('french/index.html').read_text(encoding='utf-8')
+          scripts = re.findall(r'<script>(.*?)</script>', html, re.S)
+          assert scripts, 'No inline JavaScript found'
+          Path('/tmp/french-academy.js').write_text(scripts[-1], encoding='utf-8')
+          PY
+          node --check /tmp/french-academy.js
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
