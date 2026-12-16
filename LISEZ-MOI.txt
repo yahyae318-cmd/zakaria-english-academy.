@@ -1,0 +1,12 @@
+ZAKARIA ENGLISH ACADEMY
+
+Application web progressive (PWA), pas un APK natif.
+Fonctions : leçons d'anglais avec traductions arabes et françaises, vocabulaire, quiz, points, suivi de progression et synthèse vocale si disponible. La progression est sauvegardée sur l'appareil.
+
+Installation Android :
+1. Ouvrir l'adresse GitHub Pages dans Chrome.
+2. Menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+3. Confirmer l'installation.
+
+La première publication nécessite l'activation de GitHub Pages dans Settings > Pages (Deploy from a branch, main, /(root)).
+Le programme est un parcours d'entraînement progressif. Pour atteindre réellement C1, il faut aussi pratiquer l'écoute, la conversation, la lecture et l'écriture avec des évaluations régulières.
