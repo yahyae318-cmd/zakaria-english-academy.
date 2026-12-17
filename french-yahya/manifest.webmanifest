@@ -1,0 +1,18 @@
+{
+  "name": "Yahya Français B2",
+  "short_name": "Yahya B2",
+  "description": "Actualités classées, analyses professionnelles et français B2 pour la gestion au Maroc.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#173d68",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
