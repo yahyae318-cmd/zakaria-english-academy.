@@ -1,0 +1,11 @@
+{
+  "name": "Administrateur 2ème grade",
+  "short_name": "Admin 2ème grade",
+  "description": "Préparation au concours marocain de gestion financière et comptable.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#173d68",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
