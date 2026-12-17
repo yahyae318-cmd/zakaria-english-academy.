@@ -1,4 +1,4 @@
-const CACHE="zakaria-french-academy-v3";
+const CACHE="zakaria-french-academy-v4";
 const FILES=["./","./index.html","./manifest.webmanifest","./icon.svg"];
 self.addEventListener("install",event=>{
   event.waitUntil((async()=>{
