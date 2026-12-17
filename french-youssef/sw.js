@@ -1,4 +1,4 @@
-const CACHE="youssef-french-academy-v2";
+const CACHE="youssef-french-academy-v3";
 const FILES=["./","./index.html","./manifest.webmanifest","./icon.svg"];
 self.addEventListener("install",event=>{
   event.waitUntil((async()=>{
