@@ -30,12 +30,14 @@ h2{color:var(--green);margin:0 0 5px;font-size:27px}.surah-head{display:flex;ali
 </div>
 <div class="filters" style="margin:14px 0"><button class="filter active" id="studyMode">مجالس السور</button><button class="filter" id="readMode">📖 قراءة القرآن</button><button class="filter" id="planMode">🗓️ ختمة ٦٠ يوماً</button></div>
 <section id="quranReader" class="panel hidden" style="margin-bottom:14px">
-<div class="surah-head"><div><h2>ورد التلاوة اليومي</h2><div class="meta">اقرأ من المصحف، واستمع إلى التلاوة، ثم أكد إتمام وردك.</div></div><div class="actions"><button class="btn" id="readerPrev">الصفحة السابقة</button><button class="btn primary" id="readerNext">الصفحة التالية</button></div></div>
-<div class="toolbar"><label>رقم الصفحة (١–٦٠٤)<input id="pageNumber" type="number" min="1" max="604" value="1"></label><button class="btn primary" id="loadPage">انتقل إلى الصفحة</button></div>
-<div id="pageContent" class="content-card"><p>اضغط «انتقل إلى الصفحة» لتحميل آيات الصفحة.</p></div><div class="small" id="readerStatus">يتم جلب نص الآيات والتلاوة من خدمة القرآن الكريم عند الاتصال بالإنترنت.</div>
+<div class="surah-head"><div><h2>المصحف المحمدي برواية ورش عن نافع</h2><div class="meta">النص الكامل للمصحف المحمدي المغربي: ٦٢١٤ آية، ١١٤ سورة، ٦٣٨ صفحة. تُعرض كل آية مستقلة.</div></div><div class="actions"><button class="btn" id="readerPrev">الصفحة السابقة</button><button class="btn primary" id="readerNext">الصفحة التالية</button></div></div>
+<div class="toolbar"><label>رقم الصفحة (١–٦٣٨)<input id="pageNumber" type="number" min="1" max="638" value="1"></label><button class="btn primary" id="loadPage">انتقل إلى الصفحة</button></div>
+<div class="toolbar"><label>القارئ — رواية ورش<select id="warshReciter"><option value="omar">عمر القزابري — ورش عن نافع</option><option value="kouchi">العيون الكوشي — ورش عن نافع</option></select></label><label>السورة للاستماع<select id="audioSurah"></select></label></div>
+<div class="content-card"><div style="font-weight:700;margin-bottom:8px">استماع إلى السورة كاملة</div><audio id="surahAudio" controls preload="none" style="width:100%"></audio><div class="small" id="audioStatus">اختر السورة والقارئ للاستماع.</div></div>
+<div id="pageContent" class="content-card"><p>جارٍ تجهيز المصحف المحمدي...</p></div><div class="small" id="readerStatus">يتم تحميل نص ورش من بيانات المصحف المحمدي المغربي عند الاتصال بالإنترنت.</div>
 </section>
 <section id="quranPlan" class="panel hidden" style="margin-bottom:14px">
-<div class="surah-head"><div><h2>خطة ختم القرآن في ٦٠ يوماً</h2><div class="meta">مصحف المدينة: ٦٠٤ صفحات. ورد يومي من ١٠ صفحات، و١١ صفحة في الأيام الأربعة الأولى.</div></div><button class="btn" id="resetPlan">إعادة ضبط الخطة</button></div>
+<div class="surah-head"><div><h2>خطة ختم القرآن في ٦٠ يوماً</h2><div class="meta">المصحف المحمدي: ٦٣٨ صفحة. ورد يومي موزع على ٦٠ يوماً.</div></div><button class="btn" id="resetPlan">إعادة ضبط الخطة</button></div>
 <div class="content-card"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><strong id="progressLabel">٠ من ٦٠ يوماً</strong><strong id="progressPercent">٠٪</strong></div><div style="height:12px;background:#e9e5da;border-radius:20px;overflow:hidden;margin:10px 0"><div id="progressBar" style="height:100%;width:0%;background:#285b49"></div></div><p class="small">ضع علامة «أتممت الورد» بعد قراءة الصفحات المحددة. تحفظ العلامات على هذا الجهاز والمتصفح.</p></div>
 <div id="dailyPlan" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:9px"></div>
 </section>
@@ -242,38 +244,40 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.da
 
 const planKey="majalis-quraniya-60day-progress";
 let completedDays=JSON.parse(localStorage.getItem(planKey)||"[]");
-let currentPage=1;
-function showMode(mode){
- $("quranReader").classList.toggle("hidden",mode!=="read");
- $("quranPlan").classList.toggle("hidden",mode!=="plan");
- document.querySelector(".layout").classList.toggle("hidden",mode!=="study");
- ["studyMode","readMode","planMode"].forEach((id,i)=>$(id).classList.toggle("active",["study","read","plan"][i]===mode));
- if(mode==="plan")renderPlan();
- if(mode==="read")loadQuranPage(currentPage);
+let currentPage=1,warshVerses=[],warshSurahs=[],warshPages=[],currentAudioSurah=1;
+const warshBase="https://cdn.jsdelivr.net/gh/ELAHMADI/ma-mushaf-muhammadi-data@main/data/";
+const warshReciters={omar:{name:"عمر القزابري",base:"https://server9.mp3quran.net/omar_warsh/"},kouchi:{name:"العيون الكوشي",base:"https://server11.mp3quran.net/koshi/"}};
+async function ensureWarshData(){
+ if(warshVerses.length)return;
+ $("readerStatus").textContent="جارٍ تحميل المصحف المحمدي الكامل...";
+ const [v,su]=await Promise.all([fetch(warshBase+"quran_muhammadi.json"),fetch(warshBase+"surahs.json")]);
+ if(!v.ok||!su.ok)throw new Error("تعذر الوصول إلى بيانات المصحف المحمدي");
+ warshVerses=await v.json();warshSurahs=await su.json();
+ warshPages=[...new Set(warshVerses.map(x=>x.page_mushafma))].sort((a,b)=>a-b);
+ $("audioSurah").innerHTML=warshSurahs.map(x=>'<option value="'+x.number+'">'+x.number+' — '+esc(x.name_ar)+'</option>').join("");
 }
-$("studyMode").onclick=()=>showMode("study");
-$("readMode").onclick=()=>showMode("read");
-$("planMode").onclick=()=>showMode("plan");
+function setSurahAudio(){
+ const rec=warshReciters[$("warshReciter").value],n=String(currentAudioSurah).padStart(3,"0");
+ $("surahAudio").src=rec.base+n+".mp3";
+ $("audioStatus").textContent="القارئ: "+rec.name+" · رواية ورش عن نافع · السورة كاملة.";
+}
 async function loadQuranPage(n){
- n=Math.max(1,Math.min(604,Number(n)||1));currentPage=n;$("pageNumber").value=n;
  $("pageContent").innerHTML="<p>جارٍ تحميل الآيات...</p>";$("readerStatus").textContent="يرجى الانتظار...";
  try{
-  const [textRes,audioRes]=await Promise.all([
-   fetch("https://api.alquran.cloud/v1/page/"+n+"/quran-uthmani"),
-   fetch("https://api.alquran.cloud/v1/page/"+n+"/ar.alafasy")
-  ]);
-  if(!textRes.ok)throw new Error("تعذر تحميل نص الصفحة");
-  const td=await textRes.json();const ad=audioRes.ok?await audioRes.json():null;
-  const verses=td.data.ayahs||[];const audios=ad?.data?.ayahs||[];
-  $("pageContent").innerHTML=verses.map((v,i)=>'<div class="verse">'+esc(v.text)+' <small>۞ '+v.numberInSurah+'</small>'+(audios[i]?.audio?'<div><audio controls preload="none" style="width:100%;height:34px" src="'+audios[i].audio+'"></audio></div>':"")+'</div>').join("");
-  $("readerStatus").textContent="الصفحة "+n+" · "+verses.length+" آية · التلاوة الصوتية متاحة عند توفر الاتصال.";
- }catch(e){$("pageContent").innerHTML='<p class="notice">لم نتمكن من تحميل الصفحة. تحقق من اتصال الإنترنت ثم أعد المحاولة.</p>';$("readerStatus").textContent=e.message}
+  await ensureWarshData();
+  n=Math.max(1,Math.min(warshPages.length,Number(n)||1));currentPage=n;$("pageNumber").value=n;
+  const page=warshPages[n-1],verses=warshVerses.filter(v=>v.page_mushafma===page);
+  $("pageContent").innerHTML=verses.map(v=>'<div class="verse">'+esc(v.text)+' <small>۞ '+v.aya+'</small><div class="small">سورة '+esc(warshSurahs[v.sura-1].name_ar)+' · الآية '+v.aya+'</div></div>').join("");
+  $("readerStatus").textContent="صفحة المصحف المحمدي "+n+" · "+verses.length+" آية · رواية ورش عن نافع.";
+ }catch(e){$("pageContent").innerHTML='<p class="notice">تعذر تحميل نص المصحف. تحقق من اتصال الإنترنت ثم أعد المحاولة.</p>';$("readerStatus").textContent=e.message}
 }
 $("loadPage").onclick=()=>loadQuranPage($("pageNumber").value);
 $("readerPrev").onclick=()=>loadQuranPage(currentPage-1);
 $("readerNext").onclick=()=>loadQuranPage(currentPage+1);
 $("pageNumber").addEventListener("keydown",e=>{if(e.key==="Enter")loadQuranPage($("pageNumber").value)});
-function dayRange(day){const start=day<=4?(day-1)*11+1:45+(day-5)*10;const count=day<=4?11:10;return [start,Math.min(604,start+count-1)]}
+$("audioSurah").onchange=()=>{currentAudioSurah=Number($("audioSurah").value);setSurahAudio()};
+$("warshReciter").onchange=setSurahAudio;
+function dayRange(day){const start=day<=38?(day-1)*11+1:418+(day-39)*10;const count=day<=38?11:10;return [start,Math.min(638,start+count-1)]}
 function renderPlan(){
  const done=new Set(completedDays);const count=done.size;const pct=Math.round(count/60*100);
  $("progressLabel").textContent=count+" من ٦٠ يوماً مكتملة";$("progressPercent").textContent=pct+"٪";$("progressBar").style.width=pct+"%";
