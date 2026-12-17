@@ -18,7 +18,7 @@ button{cursor:pointer}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0
 h2{color:var(--green);margin:0 0 5px;font-size:27px}.surah-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:12px}.surah-title{font-size:30px;color:var(--green);margin:0}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.tab{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;color:var(--ink)}.tab.active{background:var(--green);color:white}
 .content-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px;margin:10px 0}.content-card h3{color:#936f2c;margin:0 0 7px;font-size:19px}.content-card p{margin:0}.notice{background:#f5f0e3;border-right:4px solid var(--gold);padding:12px;border-radius:9px;color:#5e5139;font-size:14px}
 .actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{font-size:14px}.empty{text-align:center;padding:25px;color:var(--muted)}footer{text-align:center;padding:25px;color:var(--muted);font-size:13px}
-.hidden{display:none!important}.fav{color:#a17b2f}.small{font-size:13px;color:var(--muted)}
+.hidden{display:none!important}.verse{font-size:23px;line-height:2.3;padding:8px 0;border-bottom:1px solid var(--line)}.verse small{color:#9a7b42;font-size:13px}.day-card{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.day-card.done{background:#edf5ed;border-color:#9fbea3}.day-card h3{margin:0;color:var(--green);font-size:17px}.day-card p{margin:4px 0;font-size:14px}.day-card button{margin-top:7px}.fav{color:#a17b2f}.small{font-size:13px;color:var(--muted)}
 @media(max-width:760px){.layout{grid-template-columns:1fr}.list{max-height:300px}.toolbar{grid-template-columns:1fr}.surah-title{font-size:25px}}
 </style></head>
 <body>
@@ -28,6 +28,17 @@ h2{color:var(--green);margin:0 0 5px;font-size:27px}.surah-head{display:flex;ali
 <div class="toolbar"><input id="search" type="search" placeholder="ابحث عن سورة أو موضوع..."><select id="kind"><option value="all">جميع السور</option><option value="مكية">السور المكية</option><option value="مدنية">السور المدنية</option></select></div>
 <div class="filters"><button class="filter active" id="allBtn">كل السور (١١٤)</button><button class="filter" id="favBtn">★ مجالسي المحفوظة</button><span class="small" id="counter"></span></div>
 </div>
+<div class="filters" style="margin:14px 0"><button class="filter active" id="studyMode">مجالس السور</button><button class="filter" id="readMode">📖 قراءة القرآن</button><button class="filter" id="planMode">🗓️ ختمة ٦٠ يوماً</button></div>
+<section id="quranReader" class="panel hidden" style="margin-bottom:14px">
+<div class="surah-head"><div><h2>ورد التلاوة اليومي</h2><div class="meta">اقرأ من المصحف، واستمع إلى التلاوة، ثم أكد إتمام وردك.</div></div><div class="actions"><button class="btn" id="readerPrev">الصفحة السابقة</button><button class="btn primary" id="readerNext">الصفحة التالية</button></div></div>
+<div class="toolbar"><label>رقم الصفحة (١–٦٠٤)<input id="pageNumber" type="number" min="1" max="604" value="1"></label><button class="btn primary" id="loadPage">انتقل إلى الصفحة</button></div>
+<div id="pageContent" class="content-card"><p>اضغط «انتقل إلى الصفحة» لتحميل آيات الصفحة.</p></div><div class="small" id="readerStatus">يتم جلب نص الآيات والتلاوة من خدمة القرآن الكريم عند الاتصال بالإنترنت.</div>
+</section>
+<section id="quranPlan" class="panel hidden" style="margin-bottom:14px">
+<div class="surah-head"><div><h2>خطة ختم القرآن في ٦٠ يوماً</h2><div class="meta">مصحف المدينة: ٦٠٤ صفحات. ورد يومي من ١٠ صفحات، و١١ صفحة في الأيام الأربعة الأولى.</div></div><button class="btn" id="resetPlan">إعادة ضبط الخطة</button></div>
+<div class="content-card"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><strong id="progressLabel">٠ من ٦٠ يوماً</strong><strong id="progressPercent">٠٪</strong></div><div style="height:12px;background:#e9e5da;border-radius:20px;overflow:hidden;margin:10px 0"><div id="progressBar" style="height:100%;width:0%;background:#285b49"></div></div><p class="small">ضع علامة «أتممت الورد» بعد قراءة الصفحات المحددة. تحفظ العلامات على هذا الجهاز والمتصفح.</p></div>
+<div id="dailyPlan" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:9px"></div>
+</section>
 <div class="layout">
 <aside class="panel list" id="surahList" aria-label="قائمة السور"></aside>
 <section class="panel" id="detail"><div class="empty">اختر سورة من القائمة لبدء المجلس القرآني.</div></section>
@@ -228,6 +239,49 @@ cases:['دراسات حالة وتطبيقات حسب العمر',m.cases||'لل
 function choose(id){selected=id;activeTab="summary";list();render()}
 function render(){const s=surahs.find(x=>x.id===selected);if(!s)return;const fav=favorites.includes(s.id);$("detail").innerHTML='<div class="surah-head"><div><div class="meta">السورة رقم '+s.id+' · '+s.type+' · '+s.count+' آية</div><h2 class="surah-title">سورة '+esc(s.name)+'</h2></div><div class="actions"><button class="btn" id="favorite">'+(fav?'★ محفوظة':'☆ أضف إلى مجالسي')+'</button><button class="btn" id="prev">السابق</button><button class="btn" id="next">التالي</button></div></div><div class="notice">المادة الموسعة متاحة حالياً كنموذج محرر لسور مختارة، وبقية السور تظهر فيها بوضوح الأجزاء التي تحتاج إلى استكمال علمي. التفسير المعروض تلخيص بالمعنى لا اقتباس حرفي، ويجب مراجعة المصادر قبل الاستدلال الفقهي.</div><div class="tabs">'+[['summary','ملخص موسع'],['purpose','مقصد السورة'],['traditional','تفسير ابن كثير'],['modern','تفسير ابن عاشور'],['asbab','أسباب النزول'],['tadabbur','التدبر'],['prophet','دروس للنبي ﷺ'],['stories','قصص الأنبياء'],['cases','دراسات الحالة']].map(([k,v])=>'<button class="tab '+(activeTab===k?'active':'')+'" data-tab="'+k+'">'+v+'</button>').join("")+'</div><article class="content-card"><h3>'+sectionText(activeTab,s)[0]+'</h3><p style="white-space:pre-line">'+esc(sectionText(activeTab,s)[1])+'</p></article><div class="content-card"><h3>للتوسع والتحقق</h3><p>اقرأ تفسير السورة في المصادر المعتمدة، وقارن أقوال المفسرين، ولا تنسب حديثاً أو سبب نزول إلا بعد التثبت.</p><p style="margin-top:8px"><a href="https://www.altafsir.com/" target="_blank" rel="noopener">موسوعة التفسير</a>　·　<a href="https://quran.com/'+s.id+'" target="_blank" rel="noopener">قراءة السورة في Quran.com</a></p></div>';
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;render()});$("favorite").onclick=()=>{favorites=fav?favorites.filter(x=>x!==s.id):[...favorites,s.id];localStorage.setItem(favKey,JSON.stringify(favorites));render();list()};$("prev").onclick=()=>choose(Math.max(1,s.id-1));$("next").onclick=()=>choose(Math.min(114,s.id+1))}
+
+const planKey="majalis-quraniya-60day-progress";
+let completedDays=JSON.parse(localStorage.getItem(planKey)||"[]");
+let currentPage=1;
+function showMode(mode){
+ $("quranReader").classList.toggle("hidden",mode!=="read");
+ $("quranPlan").classList.toggle("hidden",mode!=="plan");
+ document.querySelector(".layout").classList.toggle("hidden",mode!=="study");
+ ["studyMode","readMode","planMode"].forEach((id,i)=>$(id).classList.toggle("active",["study","read","plan"][i]===mode));
+ if(mode==="plan")renderPlan();
+ if(mode==="read")loadQuranPage(currentPage);
+}
+$("studyMode").onclick=()=>showMode("study");
+$("readMode").onclick=()=>showMode("read");
+$("planMode").onclick=()=>showMode("plan");
+async function loadQuranPage(n){
+ n=Math.max(1,Math.min(604,Number(n)||1));currentPage=n;$("pageNumber").value=n;
+ $("pageContent").innerHTML="<p>جارٍ تحميل الآيات...</p>";$("readerStatus").textContent="يرجى الانتظار...";
+ try{
+  const [textRes,audioRes]=await Promise.all([
+   fetch("https://api.alquran.cloud/v1/page/"+n+"/quran-uthmani"),
+   fetch("https://api.alquran.cloud/v1/page/"+n+"/ar.alafasy")
+  ]);
+  if(!textRes.ok)throw new Error("تعذر تحميل نص الصفحة");
+  const td=await textRes.json();const ad=audioRes.ok?await audioRes.json():null;
+  const verses=td.data.ayahs||[];const audios=ad?.data?.ayahs||[];
+  $("pageContent").innerHTML=verses.map((v,i)=>'<div class="verse">'+esc(v.text)+' <small>۞ '+v.numberInSurah+'</small>'+(audios[i]?.audio?'<div><audio controls preload="none" style="width:100%;height:34px" src="'+audios[i].audio+'"></audio></div>':"")+'</div>').join("");
+  $("readerStatus").textContent="الصفحة "+n+" · "+verses.length+" آية · التلاوة الصوتية متاحة عند توفر الاتصال.";
+ }catch(e){$("pageContent").innerHTML='<p class="notice">لم نتمكن من تحميل الصفحة. تحقق من اتصال الإنترنت ثم أعد المحاولة.</p>';$("readerStatus").textContent=e.message}
+}
+$("loadPage").onclick=()=>loadQuranPage($("pageNumber").value);
+$("readerPrev").onclick=()=>loadQuranPage(currentPage-1);
+$("readerNext").onclick=()=>loadQuranPage(currentPage+1);
+$("pageNumber").addEventListener("keydown",e=>{if(e.key==="Enter")loadQuranPage($("pageNumber").value)});
+function dayRange(day){const start=day<=4?(day-1)*11+1:45+(day-5)*10;const count=day<=4?11:10;return [start,Math.min(604,start+count-1)]}
+function renderPlan(){
+ const done=new Set(completedDays);const count=done.size;const pct=Math.round(count/60*100);
+ $("progressLabel").textContent=count+" من ٦٠ يوماً مكتملة";$("progressPercent").textContent=pct+"٪";$("progressBar").style.width=pct+"%";
+ $("dailyPlan").innerHTML=Array.from({length:60},(_,i)=>{const day=i+1,[a,b]=dayRange(day),isDone=done.has(day);return '<article class="day-card '+(isDone?'done':'')+'"><h3>اليوم '+day+(isDone?' ✓':'')+'</h3><p>الصفحات: '+a+' – '+b+' ('+(b-a+1)+' صفحات)</p><button class="btn '+(isDone?'':'primary')+'" data-day="'+day+'">'+(isDone?'إلغاء التأكيد':'أتممت الورد')+'</button></article>'}).join("");
+ document.querySelectorAll("[data-day]").forEach(btn=>btn.onclick=()=>{const d=+btn.dataset.day;completedDays=completedDays.includes(d)?completedDays.filter(x=>x!==d):[...completedDays,d];localStorage.setItem(planKey,JSON.stringify(completedDays));renderPlan()});
+}
+$("resetPlan").onclick=()=>{if(confirm("هل تريد إعادة ضبط جميع علامات الإنجاز؟")){completedDays=[];localStorage.setItem(planKey,"[]");renderPlan()}};
+
 $("search").addEventListener("input",list);$("kind").onchange=list;$("allBtn").onclick=()=>{onlyFav=false;$("allBtn").classList.add("active");$("favBtn").classList.remove("active");list()};$("favBtn").onclick=()=>{onlyFav=true;$("favBtn").classList.add("active");$("allBtn").classList.remove("active");list()};list();choose(1);
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
 </script></body></html>
