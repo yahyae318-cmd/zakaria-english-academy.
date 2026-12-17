@@ -272,6 +272,21 @@ async function loadQuranPage(n){
   $("readerStatus").textContent="صفحة المصحف المحمدي "+n+" · "+verses.length+" آية · رواية ورش عن نافع.";
  }catch(e){$("pageContent").innerHTML='<p class="notice">تعذر تحميل نص المصحف. تحقق من اتصال الإنترنت ثم أعد المحاولة.</p>';$("readerStatus").textContent=e.message}
 }
+// Navigation entre les trois espaces principaux
+function activateMode(mode){
+ const reader=mode==="read",plan=mode==="plan";
+ $("quranReader").classList.toggle("hidden",!reader);
+ $("quranPlan").classList.toggle("hidden",!plan);
+ document.querySelector(".layout").classList.toggle("hidden",reader||plan);
+ $("studyMode").classList.toggle("active",mode==="study");
+ $("readMode").classList.toggle("active",reader);
+ $("planMode").classList.toggle("active",plan);
+ if(reader&&!warshVerses.length)loadQuranPage(currentPage);
+ if(plan)renderPlan();
+}
+$("studyMode").onclick=()=>activateMode("study");
+$("readMode").onclick=()=>activateMode("read");
+$("planMode").onclick=()=>activateMode("plan");
 $("loadPage").onclick=()=>loadQuranPage($("pageNumber").value);
 $("readerPrev").onclick=()=>loadQuranPage(currentPage-1);
 $("readerNext").onclick=()=>loadQuranPage(currentPage+1);
