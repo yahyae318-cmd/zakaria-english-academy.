@@ -1,5 +1,10 @@
 name: Update Yahya French news
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/yahya-news.yml'
+      - 'scripts/update_yahya_news.py'
   schedule:
     - cron: "15 6 * * *"
   workflow_dispatch:
