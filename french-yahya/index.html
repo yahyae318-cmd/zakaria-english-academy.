@@ -83,7 +83,51 @@ function categoryGuide(cat){const guides={
 function renderArticles(){const list=$("newsList");list.innerHTML="";const filtered=articles.filter(a=>currentCategory==="all"||a.category===currentCategory);$("articleCount").textContent=articles.length;if(!filtered.length){list.innerHTML='<div class="panel">Aucune actualité disponible dans cette rubrique pour le moment. Réessaie l’actualisation.</div>';return}
 filtered.forEach(a=>{const guide=categoryGuide(a.category);const summary=cleanText(a.description)||"Le flux ne fournit pas de résumé détaillé. Le titre permet d'identifier le sujet, mais il faut consulter la source pour confirmer les éléments précis.";const vocab=guide.terms.filter(t=>(a.title+" "+summary).toLowerCase().includes(t)).slice(0,3);const el=document.createElement("article");el.className="news";el.innerHTML='<div class="row"><span class="tag">'+escapeHTML(a.category)+'</span><span class="source">Publié le '+escapeHTML(a.date||"date non précisée")+'</span></div><h3>'+escapeHTML(a.title)+'</h3><div class="feedback"><b>📰 En bref</b><p>'+escapeHTML(summary.slice(0,1000))+'</p></div><h4>🔎 '+escapeHTML(guide.title)+'</h4><p>'+escapeHTML(guide.body)+'</p><div class="impact"><b>🇲🇦 Pourquoi c’est important pour le Maroc ?</b><p>'+escapeHTML(impactFor(a.category))+'</p></div><div class="feedback"><b>📘 Vocabulaire B2 à repérer</b><p>'+escapeHTML((vocab.length?vocab:guide.terms.slice(0,3)).join(" · "))+'</p><span class="small">Essaie de réutiliser ces expressions dans une phrase personnelle.</span></div><p><b>Question de réflexion :</b> Quels acteurs sont concernés par cette actualité et quelles conséquences concrètes peut-elle avoir ?</p><details><summary class="small">Voir la source journalistique et vérifier les détails</summary><p class="source">'+escapeHTML(a.publisher||"Source du flux Google Actualités")+'</p><a href="'+escapeHTML(a.link)+'" target="_blank" rel="noopener noreferrer">Consulter l’article original ↗</a></details>';list.append(el)})}
 document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{currentCategory=b.dataset.cat;document.querySelectorAll("[data-cat]").forEach(x=>x.classList.toggle("active",x===b));renderArticles()});
-async function loadNews(){const btn=$("refresh");btn.disabled=true;btn.textContent="Chargement…";$("newsStatus").textContent="Chargement des actualités préparées automatiquement…";$("newsStatus").classList.add("loading");try{const res=await fetch("./news.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("Fichier d’actualités indisponible");const data=await res.json();const incoming=Array.isArray(data.articles)?data.articles:[];if(!incoming.length)throw new Error("Aucun article disponible");articles=incoming.map(a=>({category:a.category||"Économie",title:a.title||"Article sans titre",description:cleanText(a.description||"Résumé non fourni par la source."),link:a.link||"https://news.google.com/",publisher:a.publisher||"Source de presse",date:a.date||""}));try{localStorage.setItem("yahya-b2-news-cache",JSON.stringify({savedAt:data.updatedAt||new Date().toISOString(),articles}))}catch(e){}renderArticles();$("newsStatus").textContent=articles.length+" actualités chargées dans l’application · mise à jour du "+new Date(data.updatedAt||Date.now()).toLocaleString("fr-FR")+". Les articles sont classés par thème ; ouvre la source pour consulter le reportage complet."}catch(e){try{const cached=JSON.parse(localStorage.getItem("yahya-b2-news-cache")||"null");if(cached&&Array.isArray(cached.articles)&&cached.articles.length){articles=cached.articles;renderArticles();$("newsStatus").textContent="Le flux actualisé est temporairement indisponible. Dernières actualités enregistrées : "+new Date(cached.savedAt).toLocaleString("fr-FR")}else {articles=embeddedNews;renderArticles();$("newsStatus").textContent="Affichage du dernier jeu d’actualités intégré à l’application · "+articles.length+" articles. La synchronisation en ligne est temporairement indisponible."}}catch(err){articles=embeddedNews;renderArticles();$("newsStatus").textContent="Affichage des actualités intégrées · "+articles.length+" articles. La mise à jour en ligne est temporairement indisponible."}finally{$("newsStatus").classList.remove("loading");btn.disabled=false;btn.textContent="↻ Actualiser les actualités"}}$("refresh").onclick=loadNews;
+async function loadNews(){
+  const btn=$("refresh");
+  btn.disabled=true;
+  btn.textContent="Chargement…";
+  $("newsStatus").textContent="Chargement des actualités…";
+  $("newsStatus").classList.add("loading");
+  try{
+    const res=await fetch("./news.json?ts="+Date.now(),{cache:"no-store"});
+    if(!res.ok) throw new Error("Fichier d’actualités indisponible");
+    const data=await res.json();
+    const incoming=Array.isArray(data.articles)?data.articles:[];
+    if(!incoming.length) throw new Error("Aucun article disponible");
+    articles=incoming.map(a=>({
+      category:a.category||"Économie",
+      title:a.title||"Article sans titre",
+      description:cleanText(a.description||"Résumé non fourni par la source."),
+      link:a.link||"https://news.google.com/",
+      publisher:a.publisher||"Source de presse",
+      date:a.date||""
+    }));
+    try{localStorage.setItem("yahya-b2-news-cache",JSON.stringify({savedAt:data.updatedAt||new Date().toISOString(),articles}));}catch(e){}
+    renderArticles();
+    $("newsStatus").textContent=articles.length+" actualités chargées · mise à jour du "+new Date(data.updatedAt||Date.now()).toLocaleString("fr-FR")+".";
+  }catch(e){
+    let restored=false;
+    try{
+      const cached=JSON.parse(localStorage.getItem("yahya-b2-news-cache")||"null");
+      if(cached&&Array.isArray(cached.articles)&&cached.articles.length){
+        articles=cached.articles;
+        $("newsStatus").textContent="Connexion indisponible : affichage des dernières actualités enregistrées ("+new Date(cached.savedAt).toLocaleString("fr-FR")+").";
+        restored=true;
+      }
+    }catch(err){}
+    if(!restored){
+      articles=embeddedNews;
+      $("newsStatus").textContent="Connexion indisponible : affichage des "+articles.length+" actualités intégrées à l’application.";
+    }
+    renderArticles();
+  }finally{
+    $("newsStatus").classList.remove("loading");
+    btn.disabled=false;
+    btn.textContent="↻ Actualiser les actualités";
+  }
+}
+$("refresh").onclick=loadNews;
 $("vocabList").innerHTML=vocabulary.map((v,i)=>'<div class="news"><div class="row"><b>'+v[0]+'</b><button class="btn" data-say="'+i+'">🔊 Écouter</button></div><p>'+v[1]+'</p><p><i>'+v[2]+'</i></p></div>').join("");
 document.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>say(vocabulary[+b.dataset.say][0]));
 function say(t){if(!("speechSynthesis"in window)){alert("La synthèse vocale n'est pas disponible.");return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="fr-FR";u.rate=.9;speechSynthesis.speak(u)}
