@@ -255,6 +255,7 @@ async function ensureWarshData(){
  warshVerses=await v.json();warshSurahs=await su.json();
  warshPages=[...new Set(warshVerses.map(x=>x.page_mushafma))].sort((a,b)=>a-b);
  $("audioSurah").innerHTML=warshSurahs.map(x=>'<option value="'+x.number+'">'+x.number+' — '+esc(x.name_ar)+'</option>').join("");
+ setSurahAudio();
 }
 function setSurahAudio(){
  const rec=warshReciters[$("warshReciter").value],n=String(currentAudioSurah).padStart(3,"0");
