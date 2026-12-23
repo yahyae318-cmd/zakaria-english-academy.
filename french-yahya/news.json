@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-22T07:25:46.978051+00:00",
+  "updatedAt": "2026-12-23T07:23:53.728809+00:00",
   "articles": [
-    {
-      "category": "Économie",
-      "title": "ENTRETIEN | Sukuk, inflation, importations… Ismaïl Lalmas démonte la loi de finances 2027 - Maghreb Émergent",
-      "description": "ENTRETIEN | Sukuk, inflation, importations… Ismaïl Lalmas démonte la loi de finances 2027 Maghreb Émergent",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnJEbVZhOVdNbGUtb2FkSkNDRW1sUnRjekx5YW94cDNxekNmS2hEUTMwWFlWWFk2azFacVhCM0d0WFJlMGdpbndYT0FLVXRhNVF5ZTVLVi1oaHBfdUlwbWhjWkc2THNmT09BbGJJWWI0bHR4a20zeWw2NFRSWjJsRHhNSWw2SUdzU1BGSWE1bjA1ajRjekhmMjZOWEhRVTBYUWJvUnI1WDVIc3VBbHQtVERXVHFrWWk1?oc=5",
-      "publisher": "Maghreb Émergent",
-      "date": "15/12/2026"
-    },
     {
       "category": "Économie",
       "title": "Télécoms : 550 millions de dollars mobilisés pour financer des infrastructures en Afrique - la vérité",
@@ -26,70 +18,6 @@
       "date": "17/12/2026"
     },
     {
-      "category": "Politique",
-      "title": "Élections et partis politiques: Abdelouafi Laftit présente cinq projets de loi au Parlement - Le360",
-      "description": "Élections et partis politiques: Abdelouafi Laftit présente cinq projets de loi au Parlement Le360",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUXlnUi03cGpkaFptNUVPRVUzM0FvVXhmQzhONXBRRFQxVVUyRFJtMDk1Y0NPU2NHRkVFd3BaT0VlUlYxRXpmb0hlcVJhNFZxM2gxTXlnSnpSQkw5dm1RV19taUlzOXAtLTgwc3hpM3MyY2NpNnItb1QwQUE4azh2eVpPMENUbEpWeW1qMFUtZWd3dG1oTGF6UEFUN0o4UW81SUZkaDRKaS1OYThnVmhSYU1qWVhNeUU4TGxMLUIwWU44R3ViLW8xTFptNDhRSVg5SGZ1cGNkYXVHOXhPczhlYnl3?oc=5",
-      "publisher": "Le360",
-      "date": "21/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "Pouvoir d’achat et État social : El Mansouri attendue au Parlement lundi prochain - Finances News Hebdo",
-      "description": "Pouvoir d’achat et État social : El Mansouri attendue au Parlement lundi prochain Finances News Hebdo",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmR2NjA3SEo1SmhnbDNzbFE4WkhLbzhQY2kxMmk3MTlWVmlyZGJKblVtTThOWkREZmtuMFhHd3pYdWxzcVRURjM2eXJ0Ml9sTGpMb19QZWsydG5oYVlITEhsY1pGT0RRVDNNYjFJS0s1enBpT2s0a0wwcHNYWlVHUEpueVRITU1VbGFNT21PMnlScFRZaHVIcllkblloQQ?oc=5",
-      "publisher": "Finances News Hebdo",
-      "date": "18/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "Chambre des représentants : lancement d’un programme d’intégration des priorités de la jeunesse dans l'action parlementaire | Page 3079 - | MapNews",
-      "description": "Chambre des représentants : lancement d’un programme d’intégration des priorités de la jeunesse dans l'action parlementaire | Page 3079 | MapNews",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSTF0ZlhZZFJ4RlJySXlTaXM2cG1HbGNyM2hzS1I0OFZnMkdtcFFvdTBiXy0ycERCUk1CQVUxaTVGTkU3NU5mYjRwUWVBWEJEM3hQZmJfOUNVU1dhd0RPenBodG1kZGhSX0RLX1ltUWlrN25nZWV3b252enk2dkhpbmY1QW1zNnlxRXdHQVAtbHFFbHhXYUxoemplYUpYR2FMb0cwaTEwOGVTU2lMb1hWRTZLVUFXaHlyQ1lGeFlvVy1HaVBQZWRkNk8yakJUal95NHNlUEpiNk81Q1JsZ3F5cjN4c1Z4SHFUX2V5cTh2cUVRMlctT1RQeTJR?oc=5",
-      "publisher": "| MapNews",
-      "date": "15/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "Sahara : El Mansouri appelle à consolider le front intérieur par la justice sociale - Hespress Français - Actualités du Maroc",
-      "description": "Sahara : El Mansouri appelle à consolider le front intérieur par la justice sociale Hespress Français - Actualités du Maroc",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUF3UlB1eW1yMzNCZldfQkVQUUpOZlhkdjhFeElZUzNZb3V2ak5LV3VuMFdjYXZ1Q3BLaTVEeGdadmVzak9HUXVqY2syVTl4MEtrLV9WSV9JOHdlT1VaRHlHYk5XVmQxdjc4TDJ4R20xcEhlREZLWWN3WXI1WG1ubjRjYWFtY2swZVN3b1pRRE11UEJmaWluTUMtZ0xzb2tDdWJYT3A1cExyMnRyV0QyY2s4elNKNnZf?oc=5",
-      "publisher": "Hespress Français - Actualités du Maroc",
-      "date": "21/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "Taxe sur l’alcool: pourquoi le Parlement a allégé la hausse prévue par la loi de finances 2027 - Le360",
-      "description": "Taxe sur l’alcool: pourquoi le Parlement a allégé la hausse prévue par la loi de finances 2027 Le360",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObE9UbzBtZFBZaEZ3SHpmcTR2eTZwQkwzazBXUHg4b3JzMGZ1QWtmMzR4bG8zQ05hc2loeFhnWGNmR1BtWmNHRG5hUkxlVFl5MUkzMHhIZW1uaTdvSzlYdXExRnVRUm1lakNXTWpHRDhNTXdQckhMMTVBMUtPS21vVnNXRGREaWxOellpNWRCeDhBM2ttcThBTFh4UE1mVVFjM3lpM096Tk8tc0p4WnpOZzZXOGNwc1NiNF9xbVhxb3lEaG4tUERKU0ZfZ0YtblA0WDhYTmZVTGtxajhpbDFCM2JneXI?oc=5",
-      "publisher": "Le360",
-      "date": "18/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "L’argent des campagnes électorales devra laisser des traces - la vérité",
-      "description": "L’argent des campagnes électorales devra laisser des traces la vérité",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zQUl2eVd0NUc1TFg4X3JpMHQwQ19DUGk1RHdhZGxTajNPQzlwdzA1ekpuUFAyTFpUY2k0X2cyb1JRTUo4V3Myczl0U0E3Ykl4ZWtfVXZaenMyakNUdUFuMmJRZUtySk9ETjFDcDBOcEIwZw?oc=5",
-      "publisher": "la vérité",
-      "date": "21/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "Fatima Ezzohra El-Mansouri reconnaît les limites des choix agricoles passés et fait de la souveraineté alimentaire la boussole de la politique agricole - برلمان.كوم",
-      "description": "Fatima Ezzohra El-Mansouri reconnaît les limites des choix agricoles passés et fait de la souveraineté alimentaire la boussole de la politique agricole برلمان.كوم",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONmlNVV9zZGUySHhUa0pMdWhnZ0FaOTdLejVtUWxBU2JFRmVPUkFFRDJYZjlXZTB4Z3JpUEE4bW1HRU1LMGtTU3ZSdTJLX2k1ZDlxWTNfNE80T2JCQjI0VWJhYTN6Tk5xenVYWEtrUlVNX0RhMlB1WEE5ZEhWbVBKZXhnQjBvUEdWQnpsYVZQMl9RV0hLVVJWR3BMc3Q2R2stamhkSFdqQXhXTUxubDNzLVFpcTFlQTJfMGlOSjlZU2FmMWVMdDQwZE9semRGaWVWYzM5R1dKeDc1dUN0cmVuMm80U1BwQUVudS1KbzkyWjBwaVd1cS1NX25faERidmZ3Zm1RdlZwQWk?oc=5",
-      "publisher": "برلمان.كوم",
-      "date": "21/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "Maroc-Philippines: Entretiens à Rabat sur les moyens de renforcer la coopération dans le domaine social - | MapNews",
-      "description": "Maroc-Philippines: Entretiens à Rabat sur les moyens de renforcer la coopération dans le domaine social | MapNews",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDhvVGpHNmRNRndvT2xkLXlHWENsOVk4Rlk4dUxnTkFjV0dBRjQ1X1dNRHFEX1h1US1ITjlSSXpNTFctSkxFQWFKd1RBOGozVl96M256MmNpR2NXdlZLNDVwMXBCOEJfOUh4eWJpNkRLUEFzNmRyX3NWUkFuOVJ2Rzh2MWgzaGdXQTAxdVNzTGJ0OVcxbjlSNjFEdFJzaEhSU3Y0UF92aXR0amtjdm1jalhNcklYbTZGT2lGMDRkWUVOb0hyTjROTDVKcnE?oc=5",
-      "publisher": "| MapNews",
-      "date": "17/12/2026"
-    },
-    {
       "category": "Sciences",
       "title": "CORDIS en 2026: retour sur une année exceptionnelle pour la recherche et l’innovation européennes - CORDIS",
       "description": "CORDIS en 2026: retour sur une année exceptionnelle pour la recherche et l’innovation européennes CORDIS",
@@ -99,27 +27,11 @@
     },
     {
       "category": "Sciences",
-      "title": "Recherche en santé : pourquoi la souveraineté thérapeutique commence dans les laboratoires académiques - VIDAL",
-      "description": "Recherche en santé : pourquoi la souveraineté thérapeutique commence dans les laboratoires académiques VIDAL",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRE13cXZYTTM1TVFDVmNUaXdSbFI3d2Q5b3Qyc29FTWp0NFBSOWM1b09VTWU4QWpUYUtTSWZBSi1rUTRxcndxc3doY3A5VkQyTGtNRC04TGNBbWcyX1BrbWJSSVhtcmNhU3FEaXRDa0poblhUenFNUHZoR2RUV21WWC1zcWhlcG9YN2NCeWFham0yeDJTdG9CcUllaHRyRVAtUG1McTd4Qi1NNmdwbC1Oa0Iwbk02cXN3dnFCc1NPekh3VWF0T1FTWElpMkZzNm8zTVpnVVZyX3lfQjA?oc=5",
-      "publisher": "VIDAL",
-      "date": "15/12/2026"
-    },
-    {
-      "category": "Sciences",
       "title": "Insuffler un esprit start-up dans la santé - EY",
       "description": "Insuffler un esprit start-up dans la santé EY",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0swSVdVYzc5WV9fUUt4djNBQWR1UTlBckhZZUVTQTE4M3c5LVl2MXlOYXhhMDl2QzZJR1dOVUVrTW5GNUFXcnpPVDRYMlRLSF95TXR4S21oZXRXRVJVWERxdi03NTJjYnVEV210NV80RGQzdTBETnE0NFVZWlFrM3JWUmRrYnpuT3lz?oc=5",
       "publisher": "EY",
       "date": "17/12/2026"
-    },
-    {
-      "category": "Sciences",
-      "title": "Innovation dans les domaines biomédical, des soins de santé et de la transformation numérique en santé - Vietnam.vn",
-      "description": "Innovation dans les domaines biomédical, des soins de santé et de la transformation numérique en santé Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTVpOUpFLXpHRVh4QmZwZzBGWERUMVZUM1ZCaXNGQXotVE0yQi1ialFLMnh5bGJZZHZZUFgwYU9wZ1RhYldHZVNaVWNyYnBmSEFDSnJUN0kzVHhxTUFiN0tTSTlKM0NySFhZNTlMTkxjNFRUNkRTOVRxeVQyTHdrUEtyWVQ1MU4ybUo2cTZTc21zVzgya0VNRjg4bw?oc=5",
-      "publisher": "Vietnam.vn",
-      "date": "19/12/2026"
     },
     {
       "category": "Sciences",
@@ -139,19 +51,43 @@
     },
     {
       "category": "Sciences",
-      "title": "Alger accueille le Dialogue africain sur la recherche et l’innovation - www.horizons.dz",
-      "description": "Alger accueille le Dialogue africain sur la recherche et l’innovation www.horizons.dz",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXQ1Z1p4OTBhMElkbnVHQlZXRWFoYUhsOG9aWlk4cm9PMFoyLWpjR2FxU0RLbmEzZDV4X245aVpmYW9veVkzV0VDbXhqajdsVnI5MFZ5MTNMWjFLRm5ObkIwNjcxLUdkVkNZTGxsQmUyanBiTUd2Qms4ZzNvSVVLTEJXb2RmUnBkc0J3blYwcjhKWjh1M2hHd1BVc2dnMXUtamhB?oc=5",
-      "publisher": "www.horizons.dz",
+      "title": "Innovation dans les domaines biomédical, des soins de santé et de la transformation numérique en santé - Báo Nghệ An",
+      "description": "Innovation dans les domaines biomédical, des soins de santé et de la transformation numérique en santé Báo Nghệ An",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUU9seHp3ay1ZcS1WSzVGbnNwZWFJaVFQaFZIelhxazFRcGcyMGVYanJfZGRNMnBpU3RYajFZVV9FWkhuQXJpczlXbUxRN2lHVnhEcmlGeXY4V2NORWJrSm53b0NWNlZScFNjWVZBSktZOFpKY2VTWVByZXN6WTZNSmdRUWpuT1lLbHJ2dkktRHR6c0lIUVZLSTRPWEdSVWNXRkUyaFQ2c2Y4cUk?oc=5",
+      "publisher": "Báo Nghệ An",
       "date": "19/12/2026"
     },
     {
       "category": "Sciences",
-      "title": "Maladie de Charcot : un américain retrouve sa voix et son autonomie grâce à un implant cérébral révolutionnaire - Science et vie",
-      "description": "Maladie de Charcot : un américain retrouve sa voix et son autonomie grâce à un implant cérébral révolutionnaire Science et vie",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVzR0VDRPYnR4QWpDWllLRFZURFhWNUVyZFY2bi1hM19ZWENkYjNqWUd5Q2Y5MFpHUnBEd1h1bU5rRUlvZEpiNzhwNl83VFVxbVZfQlJ2NmxpZS14M2RUbW1qSEhEUTRMdVJMN0dsZElQNk8ycHJEWEZNdlo3M29jX0hEOGIyb1VpeXJ5RGcwaTI2Ylo5M1AwTTc1a1F4WkZreTg0eFA2VUptX3VMWnRlZTBlbUN1X0FOTHNWLXdQLUNUNnB3TDBHUm9SMkt3Vko4V2tPV2ZaNFhWQU5pZmt0ZFpudG5rQTR3c3RnaEM1TEpWR2gwaVZjNzFnMXpKWDRjN05SMWxJT0pkUGw1N2c?oc=5",
-      "publisher": "Science et vie",
-      "date": "17/12/2026"
+      "title": "Afrique – Adoption de la déclaration d’Alger : 90 recommandations pour accélérer la recherche - Africa24 TV",
+      "description": "Afrique – Adoption de la déclaration d’Alger : 90 recommandations pour accélérer la recherche Africa24 TV",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0xQMWlSa1p5NExLbzFGSTlvWkMyQ3lhZUhuMUx1R0hSUFdCOXhDejlxSC1WekNHYzlfVTNCSXZGWEpIc1hGQjl4ZHg4ZWV1ZGM3czQ2bll1T2JJajM2ZTVieEZKY3NjbFpDNXc0RTl5bzhtakRnNV9OWm1na0I5c3ZCbE9pSkR0R1cwMGNIUUhuOGFqU2ZzNUFZd2Q3TFR0QWxnVmgwZlBROF9LOGlYOGl3?oc=5",
+      "publisher": "Africa24 TV",
+      "date": "22/12/2026"
+    },
+    {
+      "category": "Sciences",
+      "title": "Orientation stratégique du développement de produits pour le secteur de la santé. - Vietnam.vn",
+      "description": "Orientation stratégique du développement de produits pour le secteur de la santé. Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWZEbTRuSE5mb2lpTnhaeEJ5LW55TC1qVUtNTzRpbFVQRUVyTllrbFFDaEtWanN2c0RNRnJlakRQWm1kRmQyTzFKYjZzU0VqTVBFOEdxUk9jRGtQOVBxTm9zbmY1c1ZDc1hLeFJib1YtV3VNNl9OVTl6RFdkNnp0bGVybXg4OUlNY2VUT003RnJQZw?oc=5",
+      "publisher": "Vietnam.vn",
+      "date": "23/12/2026"
+    },
+    {
+      "category": "Sciences",
+      "title": "Le PM appelle à transformer le savoir et la technologie en retombées économiques et sociales concrètes - Thông tấn xã Việt Nam (TTXVN)",
+      "description": "Le PM appelle à transformer le savoir et la technologie en retombées économiques et sociales concrètes Thông tấn xã Việt Nam (TTXVN)",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQODE1V3VmMVRqX3Qydmg5a2lsV3M4Zm9uYzZ5Zng5UFZiNzEyb2Y5MlBiZkY4bVBONVJCS21rLVhkMlZfUk0zWHFBQ2NvRlZEUWNJYWdTQ3FFODZuc1BQSC0zbVVEb1lvUDZQYUFqd1lRMmdKcEppalpkZ1dHYzlrX0Y5YTlKbTJBaThCTzU1ZFBFYlFHaUZ4RWRoY1JxNzdtbmZUWEJPczE5bTR6ODNzUWJVUURTNWk4SC10WHRiWGdMLXFfX1huUHlCSnlqLWdxcWdtNU45cWw5R2QxQ1hGTTlFZW5fNUY3Vzg4?oc=5",
+      "publisher": "Thông tấn xã Việt Nam (TTXVN)",
+      "date": "21/12/2026"
+    },
+    {
+      "category": "Géopolitique",
+      "title": "L’ONU et la crise dans les territoires palestiniens occupés - Unric",
+      "description": "L’ONU et la crise dans les territoires palestiniens occupés Unric",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mUUo3UllNODhCeko1WlRyVk9rOUU3TjU1RTJvRHpBamtDZWFJbVFQNDhaMWpwcUFpRHZzSEwzUU9nSGxqSEFtSUZCMWJEUGdzZTNsNmplbkZod0J1X2xra1V3N05jTTFpSUpZ?oc=5",
+      "publisher": "Unric",
+      "date": "21/12/2026"
     },
     {
       "category": "Géopolitique",
@@ -159,14 +95,6 @@
       "description": "La nouvelle diplomatie israélienne face aux pressions internationales Le CAPE de Jérusalem",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFpuZ0taeXNHT2J5OU02bmZERDBiTlNfOXNENjgzT2FzRXdFa1JGUzZlbmwtdThfbmY4VjMxOWdTYWhqVFZRTWctV2JTNk95M0ktcURJWG9DNzhZMHZlNHVkbGVKZkZwV3BHX2dMOXVCdFhGQi1mOE9NUjFzY0xLTXZxaHg5Tm52SUtBejE3YjVucVh1WEZKaElR?oc=5",
       "publisher": "Le CAPE de Jérusalem",
-      "date": "20/12/2026"
-    },
-    {
-      "category": "Géostratégie",
-      "title": "Puissances moyennes : peuvent-elles remodeler l'ordre international ? - Atalayar",
-      "description": "Puissances moyennes : peuvent-elles remodeler l'ordre international ? Atalayar",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2N4eEdZUTJwM2xkaGtkRy1QLTdocnpaSFFMUHZLdEtsWnBfZkdoNEloMnhzUzY4QVozQko0MHBkblJoZ2I3STAwRjg5cTN2b1E5NzJrWlVqZTJNTlotb2lSUk9jVlI2dUN6SUt6MEpwWFlaZHd4SG41R1NTelFNVU5rY3J2V1RKUnpUSGE0bjdVMEVsc3RUYWQ5TzluS1NSTGtRYi1XVElweHBqTkVIUjh2RjdzY1diZy1SMFV3UXU5SzU4SDBJ?oc=5",
-      "publisher": "Atalayar",
       "date": "20/12/2026"
     },
     {
@@ -184,30 +112,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHU0TF82VEdVUzcyMGlqZHhHUjBQUUtjSzk2NEctd2VKODgxWFNvWGpCekhNd1pfb19RWFhocmpYak45QVk0QjN1S21VWVBxWUpuenA3eHJFOHpYTmttdG4tOVBDT1dVLUtyYVZQOGh4bU9xWHRoRzFwR0VXYm5ucUZ1cm0xdHpkcG91VDZuY2FRXzk0TFdDVU5ueU91TTRtbzhSakFsN1BFdzdqVGVlN2l6YUpTNEZURjdnejZIb1F1Yk1NSVFSbVNpMXB1TERaLWc?oc=5",
       "publisher": "AGENCE ECOFIN",
       "date": "17/12/2026"
-    },
-    {
-      "category": "Géostratégie",
-      "title": "La dette, le climat, l'IA et la guerre : de nouveaux facteurs de changement dans l'économie mondiale - Atalayar",
-      "description": "La dette, le climat, l'IA et la guerre : de nouveaux facteurs de changement dans l'économie mondiale Atalayar",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaXV2bEYtRWx2WHNTNDNwZTNzeEtGUm54V1NCcUhGbFRkQkVLUTZJSTlWdTFIbmR2YUJucDVXdFhUdnkyOTdpUUFZeFJZWkU2Q09UUmhBRFNwOTFhSml5UmZPWDA2SWQ2YmdYNVZnajdLeDZ1d1F6bjl5ODNLODRlekl0U0JHRGN6bFZIM1Mtd3NGWFZfY1E1WWNlU3RGckxWUWoxemZOTFZxMW5FTWdKNVdvcWd0WklOa2tWVkk3aW5CMUx5R3FyNV9uZEFfOWgyNktCbFJVT0lwOEE?oc=5",
-      "publisher": "Atalayar",
-      "date": "15/12/2026"
-    },
-    {
-      "category": "Géostratégie",
-      "title": "Construire l'autosuffisance énergétique nationale - Vietnam.vn",
-      "description": "Construire l'autosuffisance énergétique nationale Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56bkpESGVnZi02WEItY1dHN3R1emEzNHdvNGN1dmY0ejN3dGVrc2drVGZZZHpjSkxSS0kyWnFYckZwX3ZqMlNzMWlfbXpCdEhGWXBTOWRBbEJWVlYyeE1wVExjLWxuRnlYcTJMUWJ5TWtVbmM2VzZ2eEZLc2syUQ?oc=5",
-      "publisher": "Vietnam.vn",
-      "date": "16/12/2026"
-    },
-    {
-      "category": "Géostratégie",
-      "title": "Déclaration de Doral : Consensus sur les priorités du développement économique mondial - Vietnam.vn",
-      "description": "Déclaration de Doral : Consensus sur les priorités du développement économique mondial Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc181SmtJZjFTTEpEdDIzSzcxT3BiRW1GOUd0VTEwbnVIckU2clRhYWZleUNrNVp4VmlPVkkzRE4yaktYS25zTHM0T1M4SVpJSE1nWlB0WWwtOFZNMjN0alc2cWlydHRHTFN1OEJnUEczanRjLXlvVExDRmJBYWtJTVA1cDlzN2Y5NlBxXzBGRzJZTXYyc3A0RmxYVkk?oc=5",
-      "publisher": "Vietnam.vn",
-      "date": "16/12/2026"
     }
   ]
 }
