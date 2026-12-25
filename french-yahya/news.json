@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-24T07:24:41.761826+00:00",
+  "updatedAt": "2026-12-25T07:24:41.109277+00:00",
   "articles": [
-    {
-      "category": "Économie",
-      "title": "Télécoms : 550 millions de dollars mobilisés pour financer des infrastructures en Afrique - la vérité",
-      "description": "Télécoms : 550 millions de dollars mobilisés pour financer des infrastructures en Afrique la vérité",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdFdwc1JCdC1aRFV2LWMyNEx0cXZwbmJrQWNRVl94SVY3N256T2syZTJQODJuamNUeXIxc0VZdEJqLXYybWtlUk44RGtNb2ROZmhsNU93ZFVTdzlGcDRtdkkyM21QLTRIeUxLb3g2WHpVNjBpcG9mSllaVDhsWHFqYjhXcw?oc=5",
-      "publisher": "la vérité",
-      "date": "17/12/2026"
-    },
-    {
-      "category": "Économie",
-      "title": "Une mauvaise surprise fiscale pour ceux qui ont quitté leur entreprise en 2026: le gouvernement veut taxer rétroactivement les indemnités de rupture conventionnelle - BFM",
-      "description": "Une mauvaise surprise fiscale pour ceux qui ont quitté leur entreprise en 2026: le gouvernement veut taxer rétroactivement les indemnités de rupture conventionnelle BFM",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQZEgzWkhTZ0ZqTEs5YjlSNkQ0UldiUTY5b09EZEJad2xUQkxvcDhEVThPTUF0d0VxNFBaRnU5Y3NpdS03OGdHejVkcVhoNEpnNWx5SlVQdTVETUxrN0hVaFdkN2huSkZiN055MjFGQXI3SUxhbEcxRWdRNkRNVU1fRzFrMERFWW84QkNlbk1ySVFWUWktaFRrUFN6S09RN0ZEa2FOYkZnWGFza0NrcW1Rd1laRjZOUHBDZkItQXl5XzJNSVRvMF9uSkl5bXA4TFVKNWxpNUVJOWxoYzlGZ0h0azJRc2FYWUFrUEFVTEd2ZjhISk8ySDdQTk9wVWVEdHNjRlJvOTAzS0xELUNBMWs3Nm9mZmt3Q3BNcUNwVjZCa1ZtMVhlV0tfdDY2V1c1NUNyWHAySU1zMnhxZm8?oc=5",
-      "publisher": "BFM",
-      "date": "17/12/2026"
-    },
     {
       "category": "Politique",
       "title": "Élections et partis politiques: Abdelouafi Laftit présente cinq projets de loi au Parlement - Le360",
@@ -43,27 +27,19 @@
     },
     {
       "category": "Politique",
-      "title": "Maroc-Philippines: Entretiens à Rabat sur les moyens de renforcer la coopération dans le domaine social - | MapNews",
-      "description": "Maroc-Philippines: Entretiens à Rabat sur les moyens de renforcer la coopération dans le domaine social | MapNews",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcDhvVGpHNmRNRndvT2xkLXlHWENsOVk4Rlk4dUxnTkFjV0dBRjQ1X1dNRHFEX1h1US1ITjlSSXpNTFctSkxFQWFKd1RBOGozVl96M256MmNpR2NXdlZLNDVwMXBCOEJfOUh4eWJpNkRLUEFzNmRyX3NWUkFuOVJ2Rzh2MWgzaGdXQTAxdVNzTGJ0OVcxbjlSNjFEdFJzaEhSU3Y0UF92aXR0amtjdm1jalhNcklYbTZGT2lGMDRkWUVOb0hyTjROTDVKcnE?oc=5",
-      "publisher": "| MapNews",
-      "date": "17/12/2026"
-    },
-    {
-      "category": "Politique",
-      "title": "Taxe sur l’alcool: pourquoi le Parlement a allégé la hausse prévue par la loi de finances 2027 - Le360",
-      "description": "Taxe sur l’alcool: pourquoi le Parlement a allégé la hausse prévue par la loi de finances 2027 Le360",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObE9UbzBtZFBZaEZ3SHpmcTR2eTZwQkwzazBXUHg4b3JzMGZ1QWtmMzR4bG8zQ05hc2loeFhnWGNmR1BtWmNHRG5hUkxlVFl5MUkzMHhIZW1uaTdvSzlYdXExRnVRUm1lakNXTWpHRDhNTXdQckhMMTVBMUtPS21vVnNXRGREaWxOellpNWRCeDhBM2ttcThBTFh4UE1mVVFjM3lpM096Tk8tc0p4WnpOZzZXOGNwc1NiNF9xbVhxb3lEaG4tUERKU0ZfZ0YtblA0WDhYTmZVTGtxajhpbDFCM2JneXI?oc=5",
-      "publisher": "Le360",
-      "date": "18/12/2026"
-    },
-    {
-      "category": "Politique",
       "title": "Sahara : El Mansouri appelle à consolider le front intérieur par la justice sociale - Hespress Français - Actualités du Maroc",
       "description": "Sahara : El Mansouri appelle à consolider le front intérieur par la justice sociale Hespress Français - Actualités du Maroc",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUF3UlB1eW1yMzNCZldfQkVQUUpOZlhkdjhFeElZUzNZb3V2ak5LV3VuMFdjYXZ1Q3BLaTVEeGdadmVzak9HUXVqY2syVTl4MEtrLV9WSV9JOHdlT1VaRHlHYk5XVmQxdjc4TDJ4R20xcEhlREZLWWN3WXI1WG1ubjRjYWFtY2swZVN3b1pRRE11UEJmaWluTUMtZ0xzb2tDdWJYT3A1cExyMnRyV0QyY2s4elNKNnZf?oc=5",
       "publisher": "Hespress Français - Actualités du Maroc",
       "date": "21/12/2026"
+    },
+    {
+      "category": "Politique",
+      "title": "CDH: le Maroc appelle à faire du football un levier d'inclusion des migrants et des réfugiés - | MapNews",
+      "description": "CDH: le Maroc appelle à faire du football un levier d'inclusion des migrants et des réfugiés | MapNews",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMzRjaXlQYlh3emx5cDdEUVdRemxNSjJyY09zSTNSZWtYcUdPYjlIUkZfaWNSOWN5MDE0LVp6cWtxVkpDN1ZoQzNLMzJLVkZvSHl4RzZqWVJqa05PRzlOdG5HTk5QWjlwTFR5VnZBVEF0aXdnYXhiQUtsd0I2QkRTQWs2ZXpPckRJdE1ERHlYVl9kM0hqN002dGI2ZGI3aFBqOXgtN2FEaDF5V2dxR3YwWlRIeHZYREd1WnRCQWhRT0k1ZUY2WjJWeHkzSHlWbDZBR0lKSkVn?oc=5",
+      "publisher": "| MapNews",
+      "date": "22/12/2026"
     },
     {
       "category": "Politique",
@@ -75,11 +51,19 @@
     },
     {
       "category": "Politique",
-      "title": "Fatima Ezzohra El-Mansouri reconnaît les limites des choix agricoles passés et fait de la souveraineté alimentaire la boussole de la politique agricole - برلمان.كوم",
-      "description": "Fatima Ezzohra El-Mansouri reconnaît les limites des choix agricoles passés et fait de la souveraineté alimentaire la boussole de la politique agricole برلمان.كوم",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONmlNVV9zZGUySHhUa0pMdWhnZ0FaOTdLejVtUWxBU2JFRmVPUkFFRDJYZjlXZTB4Z3JpUEE4bW1HRU1LMGtTU3ZSdTJLX2k1ZDlxWTNfNE80T2JCQjI0VWJhYTN6Tk5xenVYWEtrUlVNX0RhMlB1WEE5ZEhWbVBKZXhnQjBvUEdWQnpsYVZQMl9RV0hLVVJWR3BMc3Q2R2stamhkSFdqQXhXTUxubDNzLVFpcTFlQTJfMGlOSjlZU2FmMWVMdDQwZE9semRGaWVWYzM5R1dKeDc1dUN0cmVuMm80U1BwQUVudS1KbzkyWjBwaVd1cS1NX25faERidmZ3Zm1RdlZwQWk?oc=5",
-      "publisher": "برلمان.كوم",
-      "date": "21/12/2026"
+      "title": "Taxe sur l’alcool: pourquoi le Parlement a allégé la hausse prévue par la loi de finances 2027 - Le360 - Le média des actualités du Maroc",
+      "description": "Taxe sur l’alcool: pourquoi le Parlement a allégé la hausse prévue par la loi de finances 2027 Le360 - Le média des actualités du Maroc",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObE9UbzBtZFBZaEZ3SHpmcTR2eTZwQkwzazBXUHg4b3JzMGZ1QWtmMzR4bG8zQ05hc2loeFhnWGNmR1BtWmNHRG5hUkxlVFl5MUkzMHhIZW1uaTdvSzlYdXExRnVRUm1lakNXTWpHRDhNTXdQckhMMTVBMUtPS21vVnNXRGREaWxOellpNWRCeDhBM2ttcThBTFh4UE1mVVFjM3lpM096Tk8tc0p4WnpOZzZXOGNwc1NiNF9xbVhxb3lEaG4tUERKU0ZfZ0YtblA0WDhYTmZVTGtxajhpbDFCM2JneXI?oc=5",
+      "publisher": "Le360 - Le média des actualités du Maroc",
+      "date": "18/12/2026"
+    },
+    {
+      "category": "Politique",
+      "title": "M’diq : Le 4e Forum régional du transport se penche sur les enjeux du Maroc à l’horizon 2030 - | MapNews",
+      "description": "M’diq : Le 4e Forum régional du transport se penche sur les enjeux du Maroc à l’horizon 2030 | MapNews",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRUtldFJqNEtfQW56TlVpTlNlVWRHam5LU3NsdUZMZ09qZmZGbC1XamtzWWlCbGNfSW9QUWVwMnRqdi1JYmtkcGg1NzBOTzNoR0dETWlRai1KWkVzNzF2U0NadXBLM0NTRzhtNFNhV2U2c0lFTHhMYXB3MHRxbzdNQjBaSkVXU3hrU1l5VW9nTlBzRW9ZUHhQSjNoN3R0WWdxdzh0NVNqY3M1M0llZk9icC16NHdZUm16SkZrai1Jc1JDVFoySm1JZnZna1RkTUYwRWZYbGFWNk0?oc=5",
+      "publisher": "| MapNews",
+      "date": "24/12/2026"
     },
     {
       "category": "Sciences",
@@ -88,14 +72,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON1N2TjJoSHVIT2VJQXowQk1zUEJtMGJRa1ZjTWtRVDhWa2YxYUhhb29qSEZzakIteDlVdUVfYjJQQzB5N0J1eExaVVFiTzRrMlY5dUtOUUhhU0NsY3pEWjZwejVjVGpVY0ZGNzRfRGZ6WUhldzZfOHZwUW5iWkR6SFpYMDZyczhMVHp6QTk1VmdHdlgwdUhIaTVNbXp5VXRIelpsdG9lSklhMzNNT0FqNFl2UkF5RVdFVnUxcktoam96TnM?oc=5",
       "publisher": "CORDIS",
       "date": "21/12/2026"
-    },
-    {
-      "category": "Sciences",
-      "title": "Insuffler un esprit start-up dans la santé - EY",
-      "description": "Insuffler un esprit start-up dans la santé EY",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0swSVdVYzc5WV9fUUt4djNBQWR1UTlBckhZZUVTQTE4M3c5LVl2MXlOYXhhMDl2QzZJR1dOVUVrTW5GNUFXcnpPVDRYMlRLSF95TXR4S21oZXRXRVJVWERxdi03NTJjYnVEV210NV80RGQzdTBETnE0NFVZWlFrM3JWUmRrYnpuT3lz?oc=5",
-      "publisher": "EY",
-      "date": "17/12/2026"
     },
     {
       "category": "Sciences",
@@ -115,11 +91,19 @@
     },
     {
       "category": "Sciences",
-      "title": "Orientation stratégique du développement de produits pour le secteur de la santé. - Vietnam.vn",
-      "description": "Orientation stratégique du développement de produits pour le secteur de la santé. Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWZEbTRuSE5mb2lpTnhaeEJ5LW55TC1qVUtNTzRpbFVQRUVyTllrbFFDaEtWanN2c0RNRnJlakRQWm1kRmQyTzFKYjZzU0VqTVBFOEdxUk9jRGtQOVBxTm9zbmY1c1ZDc1hLeFJib1YtV3VNNl9OVTl6RFdkNnp0bGVybXg4OUlNY2VUT003RnJQZw?oc=5",
+      "title": "Connecter les technologies, les données et les ressources pour développer des soins de santé intelligents dans la région du delta du Mékong. - Vietnam.vn",
+      "description": "Connecter les technologies, les données et les ressources pour développer des soins de santé intelligents dans la région du delta du Mékong. Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWE1MWm1UQVdoUGxvVk9BalA3M0hSUFVYcno2cnhfMVhSdllqem1BcTd0QTUzVzJhc1JzVEQ2aHh0ZmdjOTMyT0JwRTdtNHJ5R3h4dVZuZG03NG91OE1OYTk5QVFjb1B5bU9BT2ZqUVV0ZFA4VE9SVkVPeTZGMEc4RmlDM2E3bzlUTE94SUVCUWY5RTF0Tk5VNUlxZ1FPSWFpel9fVA?oc=5",
       "publisher": "Vietnam.vn",
-      "date": "23/12/2026"
+      "date": "24/12/2026"
+    },
+    {
+      "category": "Sciences",
+      "title": "Pr El Hadi Benyoussef dans « L’invité du jour » : porter la Déclaration d’Alger au niveau des instances africaines pour la réussite de STISA 2034 - الإذاعة الجزائرية |",
+      "description": "Pr El Hadi Benyoussef dans « L’invité du jour » : porter la Déclaration d’Alger au niveau des instances africaines pour la réussite de STISA 2034 الإذاعة الجزائرية |",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qZ053UkJBR3R0Q3lHVTdmNkZUaDBzMnZobGQzVm96Tm9xOU9hcHUyX0IzU0MxY2pSTUM5dHlhY1ZoenAtYmpxcXgwTGdYWWFmX1lzLXpB?oc=5",
+      "publisher": "الإذاعة الجزائرية |",
+      "date": "24/12/2026"
     },
     {
       "category": "Sciences",
@@ -131,14 +115,6 @@
     },
     {
       "category": "Sciences",
-      "title": "Le Vietnam et l’Autriche veulent impulser leur coopération technologique et innovante - Vietnam+ (VietnamPlus)",
-      "description": "Le Vietnam et l’Autriche veulent impulser leur coopération technologique et innovante Vietnam+ (VietnamPlus)",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaU85YzZxLVV2dV9XTlZOZkNaczB2ZjdWUG5EdDVXM0h4Z1FUVU1IT2lLY25tYi10NDNPTlNaY2Z0VkZvTUlKcmlFY0g1WVlUd200Tkx1R0hCbUJRVWl2NFBaZGJreWZyWGxsdHRSTTZDM0c1dndudDdOVlN1ZlM3cDZJQ1hPU3lRSEVpbUMzOHU0LUFqUnA1dmNhVEQ1ZFg4UjF0dE1uQ29ibFlhR2E3WGhzNmE4LUYtVGdrd2RiZXpRMXM?oc=5",
-      "publisher": "Vietnam+ (VietnamPlus)",
-      "date": "23/12/2026"
-    },
-    {
-      "category": "Sciences",
       "title": "En 1816, un médecin de 35 ans a roulé du papier pour écouter le cœur d’une patiente : ce tube improvisé est devenu le premier stéthoscope - Science et vie",
       "description": "En 1816, un médecin de 35 ans a roulé du papier pour écouter le cœur d’une patiente : ce tube improvisé est devenu le premier stéthoscope Science et vie",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbUN6U2M5RFVjeGtjRGNhQ3I5QzVzQ1NZWmF3SGxYel9EVFRCUFBJaVdNZ2d2T0EydUxHbERTUmpSaXMxa0hsNTFvVDhhQmtlVkE1WTNVU0ItNVNxNEx2UHgyelczV1h5cFp4dkswQk1GT0liVWlHb2JoclBrT09ITjlUb3JOZDd1MHlxR2U2X0x1WktGQ2E3ekNiWFFyQjlXc1A4WmJuZ3hDOWJTeUEtU1lLdUxKM0RzUWpobVpyVXlHM2k1TFlKb2ROZTlial9vVXMtTkdOVjdSMFZHeFdTdHhfRDRrNUVodjV1Z24yMlN5bTJuclpGVVVNV0RZT3NNMjFJdWl5RjNhUE9LQXJPUA?oc=5",
@@ -146,12 +122,20 @@
       "date": "22/12/2026"
     },
     {
+      "category": "Sciences",
+      "title": "Candidature pour l'attribution du prix provincial de la science, de la technologie et de l'innovation de Thanh Hoa en 2026 - Vietnam.vn",
+      "description": "Candidature pour l'attribution du prix provincial de la science, de la technologie et de l'innovation de Thanh Hoa en 2026 Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3kyRmh5amNSS09aWXRLZl85d2MyUE5maE95M25xQTVzV0hIdTlfX083ZE5uWjhnbHQ5X2djbklLak9VMEN2aWk5M1NhcEtYZHJfNE1qbjNaVmtUWm42RVNjMkZFUk04eGVrSUJpRWhrMDBXSWEzTy1FVDBmRWlBeWUtQXZYdV9hNmFNSzkzSjlraWh5a0wzY1pVSmMwdkZlNmNUWUNodk45bW5qVHc?oc=5",
+      "publisher": "Vietnam.vn",
+      "date": "25/12/2026"
+    },
+    {
       "category": "Géopolitique",
-      "title": "L’ONU et la crise dans les territoires palestiniens occupés - Unric",
-      "description": "L’ONU et la crise dans les territoires palestiniens occupés Unric",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mUUo3UllNODhCeko1WlRyVk9rOUU3TjU1RTJvRHpBamtDZWFJbVFQNDhaMWpwcUFpRHZzSEwzUU9nSGxqSEFtSUZCMWJEUGdzZTNsNmplbkZod0J1X2xra1V3N05jTTFpSUpZ?oc=5",
-      "publisher": "Unric",
-      "date": "21/12/2026"
+      "title": "L’harmonie asiatique, un nouveau paradigme pour faire la paix au XXIe siècle ? - Areion24.news",
+      "description": "L’harmonie asiatique, un nouveau paradigme pour faire la paix au XXIe siècle ? Areion24.news",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXlnTlFibjBxbHRPdkpsT01IOE5jbFRfSlFfRmhtOVpCSWo0ejBmYldFcXpWMGM2cHpROTdwVm5xSWNRQl9FTEUzNXhYdTlYT2JVWEIwYnBIVVJmcC0zb1RRNjJ1bE5sYlBNTFVCeG1ubGw0dG92bHBuUWE0Y0lMMjN2eDRsaVRYMjk1TWJlYWtKQk93TTB5Uko4OS0zMzFDbHppT1BKdkxRU2F1SUdZbS1R0gG3AUFVX3lxTE5iMHh2T1EyWVk5VmRRMUMyR1ZBMU84QWdxYldZWU9KUm1kWXZSZzhtcVFOMGgydE1FRnlTaFNSQ3JidWlLU1RTZkozVkJKcS02Sy02WGgxX29DMDVlbHlFRjRWS3hWWXlHdWE4SGViTGNhZjJ4ZUxmRUNVODZQOVdZTlZ3N2NZcGRHT3B2NHVFZXhaX2hXNGZjTXV3Z3REanVGdmJzMXo1NGJQVjFLV0ZmZHhnWGNYYw?oc=5",
+      "publisher": "Areion24.news",
+      "date": "24/12/2026"
     },
     {
       "category": "Géopolitique",
@@ -163,19 +147,11 @@
     },
     {
       "category": "Géostratégie",
-      "title": "Initiative Atlantique : une thèse analyse les enjeux géostratégiques de la vision marocaine - Hespress Français - Actualités du Maroc",
-      "description": "Initiative Atlantique : une thèse analyse les enjeux géostratégiques de la vision marocaine Hespress Français - Actualités du Maroc",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeDB2OU9HQ3V6UEhyWnNsNHNxXzJJbGZaVi02eEM2TGhRMTlNal9ZQk4yMHRSTDFMOGxDazRjSjZVb2FnNFlSdlI1ckZfR09YYXhLWHRsLVdHLXNCdUllRGdicDNMNGwySTZJS3hJWGEwWDFDc0t6LUVOQXFCSEpmX1hPcW1SQi1mZEtIeGk2RGFLTEkwLXR3Y09JdzFuVERYaGRKY2tGbUpxdkJkWmYtdTAzTVZ4OXJzMXE4eXBxdlltQUk?oc=5",
-      "publisher": "Hespress Français - Actualités du Maroc",
-      "date": "19/12/2026"
-    },
-    {
-      "category": "Géostratégie",
-      "title": "Maurice : une stratégie de 325 millions $ pour exploiter davantage le potentiel maritime - AGENCE ECOFIN",
-      "description": "Maurice : une stratégie de 325 millions $ pour exploiter davantage le potentiel maritime AGENCE ECOFIN",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHU0TF82VEdVUzcyMGlqZHhHUjBQUUtjSzk2NEctd2VKODgxWFNvWGpCekhNd1pfb19RWFhocmpYak45QVk0QjN1S21VWVBxWUpuenA3eHJFOHpYTmttdG4tOVBDT1dVLUtyYVZQOGh4bU9xWHRoRzFwR0VXYm5ucUZ1cm0xdHpkcG91VDZuY2FRXzk0TFdDVU5ueU91TTRtbzhSakFsN1BFdzdqVGVlN2l6YUpTNEZURjdnejZIb1F1Yk1NSVFSbVNpMXB1TERaLWc?oc=5",
-      "publisher": "AGENCE ECOFIN",
-      "date": "17/12/2026"
+      "title": "Puissances moyennes : peuvent-elles remodeler l'ordre international ? - Atalayar",
+      "description": "Puissances moyennes : peuvent-elles remodeler l'ordre international ? Atalayar",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2N4eEdZUTJwM2xkaGtkRy1QLTdocnpaSFFMUHZLdEtsWnBfZkdoNEloMnhzUzY4QVozQko0MHBkblJoZ2I3STAwRjg5cTN2b1E5NzJrWlVqZTJNTlotb2lSUk9jVlI2dUN6SUt6MEpwWFlaZHd4SG41R1NTelFNVU5rY3J2V1RKUnpUSGE0bjdVMEVsc3RUYWQ5TzluS1NSTGtRYi1XVElweHBqTkVIUjh2RjdzY1diZy1SMFV3UXU5SzU4SDBJ?oc=5",
+      "publisher": "Atalayar",
+      "date": "20/12/2026"
     }
   ]
 }
