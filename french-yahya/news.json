@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:29:04.091499+00:00",
+  "updatedAt": "2027-01-02T07:11:52.162404+00:00",
   "articles": [
     {
       "category": "Économie",
@@ -19,6 +19,14 @@
     },
     {
       "category": "Politique",
+      "title": "La cheffe du gouvernement face à la révolution des attentes – Par Abdelhamid Jmahri - Quid.ma",
+      "description": "La cheffe du gouvernement face à la révolution des attentes – Par Abdelhamid Jmahri Quid.ma",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ01XMlpneE1FUVRsUk5vZE1hbmFTc255UXJ0WWh0TXFDa1VRREVETFZjbHZBdmVQMzh1eU5odkRCVjNWLVZTT3E4U01zYmJQeU5PbEFXQzRFY19ndDlVRVc5TXJTd0pFYnRDVXVwLTBUS2NjM0xYTVpDNVRnbUJUQk5QR3F4Ry1Pb1Q0VG5iNEVfY0NfaUdfSGVEVmFnOTVFNWdOWURrUEpMVnZqTk54dVo1U0gtSzhr?oc=5",
+      "publisher": "Quid.ma",
+      "date": "29/12/2026"
+    },
+    {
+      "category": "Politique",
       "title": "Mme Guellaa tient à Rabat une réunion avec les représentants du corps interministériel des administrateurs - | MapNews",
       "description": "Mme Guellaa tient à Rabat une réunion avec les représentants du corps interministériel des administrateurs | MapNews",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZmg3aHlWNEZWV01ueEF2bzlXVU9SSWlqOHFBRVM2MEt3MXJLVWlsNlltUGlyTFIxUG9OaVpUcjMwUTNZTVhvWHBYRlc3RjJIT3Q3TmktSEY0SFBSaTBnWUkyRTlyLXpMa2d2VjFNX1BGZVF4bmM3Z1F4WEx2eGlFV3ZCd08wSlV0SFpPUHAyRzY1Wm1yNldGWW9KdFRFWEt6Q3V2TVdTRmNpcmxHdW1BdWFncTJiUTRGTVdmZDYwVjFkc0h4eTV6eEtUaw?oc=5",
@@ -27,35 +35,11 @@
     },
     {
       "category": "Sciences",
-      "title": "Le Vietnam mise sur la tech pour doper sa croissance - lecourrier.vn",
-      "description": "Le Vietnam mise sur la tech pour doper sa croissance lecourrier.vn",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmh4aFpyR2d2RTJyakFhb1ZsWUNNdXhkYVR3SHVCd2UzVWl6d2w3a0pmNThaU0VFcWlrUHhoVWtUSlZyR2d2ckdZcktNMWRTbF9BYlVMUzVZdFpzMWs5dGhmaUlFZEpZaDltZ0lzaTczSmlMdXJxLXh5cjh0NkRSSllVS3AtcjVfMmlfdUJZbDM?oc=5",
-      "publisher": "lecourrier.vn",
-      "date": "25/12/2026"
-    },
-    {
-      "category": "Sciences",
-      "title": "Sciences, technologies et innovation: de nouveaux moteurs de croissance pour le Vietnam - VOV5.VN",
-      "description": "Sciences, technologies et innovation: de nouveaux moteurs de croissance pour le Vietnam VOV5.VN",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSmxVWG9iel9oRW1sZVltM2hNaFdYM2E0Um9razlIVEsxcmZ3akg0YXZzSjE4MUp2THdXVi1SX3pRcFRNSTFmOHdtOFZ3UGs3WHJNbWJSNmVUWTRKYmFTM0J3NE0xbHNpWlZ6ZDUtZWNwTzROM1VhOG9haXc4SkdjNmZoSTZBakMxdGc3LVlGRW1NeGVVcUI1Mnh3bUFUTFBLaUdpczctNldBZ1JabDhET0swUUFYZ3pvN0FTeUdOdUExUmpWR09naWdqUTMtWlAyVnRfa2JMUzFjVERfNmZmX2VKTnQ0VE5mVkpGRGNR?oc=5",
-      "publisher": "VOV5.VN",
-      "date": "31/12/2026"
-    },
-    {
-      "category": "Sciences",
-      "title": "En 2021, des chercheurs ont montré qu’on pouvait dialoguer avec des dormeurs : en plein rêve, certains ont donné le résultat d’un calcul en bougeant les yeux - Science et vie",
-      "description": "En 2021, des chercheurs ont montré qu’on pouvait dialoguer avec des dormeurs : en plein rêve, certains ont donné le résultat d’un calcul en bougeant les yeux Science et vie",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPdERkU3B5MmtvQ3BnQ19wVEIyMUVDb0xhS2Q2dENtQ3BKOXZYdDk3bFlQLThoRkNycktZUDhSM203Yl95Q0tGUHJIN09jRnV3NGlncXBXanNWUU1OOEJ3bVk4NzB5TGotQzhqS20xSWkxQ252eWQwQTZYQ1E3YU1ZNTdjYmVkV3VRZXdTekc1bVplTDRkb2hkZm8tbWU4NVFWX3NTS0F2eGd0UHdyRWFiSDNfMDFqLW8yeTI3eDVoOWEzLWZhUV9jRFFBeGRUZkZGSU5DMWFoOHU1TmdjcWdCZjBaYTBjUnlfbFB0M3dyUjZGNGpKb21ZaWRZVVJXUHhkRU5ZUzFXR0VqQS1fQXBHXy1VSS1JSGRGcjRrUnV4X1dadjlWYWcwX0xISTVTYWd3bWpF?oc=5",
-      "publisher": "Science et vie",
-      "date": "31/12/2026"
-    },
-    {
-      "category": "Sciences",
-      "title": "Consortium franco-britannique : biomarqueurs - Fondation FondaMental",
-      "description": "Consortium franco-britannique : biomarqueurs Fondation FondaMental",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeEVTY0Q4ZUxfaEdKbG9HYnhGYXpzVFBGWGo0dl9McmVoMUxtSV8tcG92b2NidGJMMWJWR0tXZEFkMVpfOEhNX2xpRHFKZzNVc3ZnaHpaUTlOU1dzc2dFT1NyeTNtenlOU1hoMVZueER0Y2htT0NwS1Z1NTdfQk1UcGI4NjV1eDc4ekVqTEdIZ3c4em92elE?oc=5",
-      "publisher": "Fondation FondaMental",
-      "date": "25/12/2026"
+      "title": "L’innovation en Essonne - Conseil départemental de l'Essonne",
+      "description": "L’innovation en Essonne Conseil départemental de l'Essonne",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0FndjBUbDFXZi0yN1dMbDBYS25iaWM3Y2NFc3pKdTl0b3JEclVKZDVqc29tcExZeHNQV0lTNEw2c3NOYkljaUNlc2VTSGpHRWoxeXlnVDc0MzdxMDY5MW9VTXRoUjVvZExVdms4d1NmU25RazJPQi1rZ2tHNzl0MFJpaEpBWFZsRXZidzZlNA?oc=5",
+      "publisher": "Conseil départemental de l'Essonne",
+      "date": "29/12/2026"
     },
     {
       "category": "Sciences",
@@ -67,10 +51,10 @@
     },
     {
       "category": "Sciences",
-      "title": "France Inter. . \"Toutes les nouvelles technologies, toutes les révolutions technologiques sont issues de la recherche fondamentale\" : pour la médaille d'or du CNRS 2026 Jacqueline Bloch, le financement de la recherche fondamentale est essentiel \"si l’on veut rester à l’avant des nouvelles technologies\". https://l.franceinter.fr/xm2 - Facebook",
-      "description": "France Inter. . \"Toutes les nouvelles technologies, toutes les révolutions technologiques sont issues de la recherche fondamentale\" : pour la médaille d'or du CNRS 2026 Jacqueline Bloch, le financement de la recherche fondamentale est essentiel \"si l’on veut rester à l’avant des nouvelles technologies\". https://l.franceinter.fr/xm2 Facebook",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQkNGY1NTV0dFd3F3Q2p2WXlmUDJKUi1FZ1l4cnJpdTJzbGFYZzZRcVo3UXJTS05EMFdja1N3TXpDbjFsejhDMDRHZWFNYzdtVzY4VEJkdGhDcWFvMW1jYjA2bXI1QWtybTd2UFhOZTJ6YWNUTWdrWE11V3dBQmkyWXE0UkNOVnBBZmVLbl9FQk5UaFl5Uk1ZYlU4dks?oc=5",
-      "publisher": "Facebook",
+      "title": "En 2021, des chercheurs ont montré qu’on pouvait dialoguer avec des dormeurs : en plein rêve, certains ont donné le résultat d’un calcul en bougeant les yeux - Science et vie",
+      "description": "En 2021, des chercheurs ont montré qu’on pouvait dialoguer avec des dormeurs : en plein rêve, certains ont donné le résultat d’un calcul en bougeant les yeux Science et vie",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPdERkU3B5MmtvQ3BnQ19wVEIyMUVDb0xhS2Q2dENtQ3BKOXZYdDk3bFlQLThoRkNycktZUDhSM203Yl95Q0tGUHJIN09jRnV3NGlncXBXanNWUU1OOEJ3bVk4NzB5TGotQzhqS20xSWkxQ252eWQwQTZYQ1E3YU1ZNTdjYmVkV3VRZXdTekc1bVplTDRkb2hkZm8tbWU4NVFWX3NTS0F2eGd0UHdyRWFiSDNfMDFqLW8yeTI3eDVoOWEzLWZhUV9jRFFBeGRUZkZGSU5DMWFoOHU1TmdjcWdCZjBaYTBjUnlfbFB0M3dyUjZGNGpKb21ZaWRZVVJXUHhkRU5ZUzFXR0VqQS1fQXBHXy1VSS1JSGRGcjRrUnV4X1dadjlWYWcwX0xISTVTYWd3bWpF?oc=5",
+      "publisher": "Science et vie",
       "date": "31/12/2026"
     },
     {
@@ -90,12 +74,36 @@
       "date": "28/12/2026"
     },
     {
+      "category": "Sciences",
+      "title": "« Les entreprises tech pourraient provoquer un Tchernobyl de l'IA, un incident majeur et dramatique qui retournerait massivement l'opinion publique et les instances réglementaires contre eux » - Science et vie",
+      "description": "« Les entreprises tech pourraient provoquer un Tchernobyl de l'IA, un incident majeur et dramatique qui retournerait massivement l'opinion publique et les instances réglementaires contre eux » Science et vie",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQNk1GOVNkMlFsWnpQRTRaWnBMODhjcTd2TTdQN291MzM2eFZwWG5weFpYQ2NGbmRQbmNac2l5c0JWbGczR0ptUnlETlpUdDc1eFN4d2Q5OEFLTUpXcVM3enZVQU5fREVPalJ1SHY1QThjUVNXclg1czFNaVdYVzNFYThNcFduc1VJa3dNcnFqdjR5Z0xzRUdkVWtuX3lOR2hFVWN5N0dIVUE2dDJHS3J3OE9RNDlHRkUzRDRycWJJRXRrczBPX1l2MzVEZFlLaE1GTDYtMWpJV0VLbGxoVVQ5NTFGSXB6YTZIR1ZJb2lMS3hTcGNnX3doWGFYMFVaVDh6dlFtbmlUMnNfampxN0ZFRUROR3hieHUxV0RDeGxZY21tMUdCaGV3SFE5aGlhLTJEWTM5NElQQlQtVjRUeEZvMzVvY2NHQzd0dFkzYU11R3AxX1VncHM4VGJTYVVOMW11cGZR?oc=5",
+      "publisher": "Science et vie",
+      "date": "01/01/2027"
+    },
+    {
+      "category": "Sciences",
+      "title": "8 événements clés en sciences, technologies, innovation et transformation numérique en 2026 - Vietnam.vn",
+      "description": "8 événements clés en sciences, technologies, innovation et transformation numérique en 2026 Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY0lMOHNheGVfVS01aGNINVprc3ZvekhrY091T0VZT3JCS2ZWeEtvRERlZXdrTkY0bDVNV1M0WGdBR2FZOXIxcnBaMHJ6QkgwRUhsYXNVM2tDbzZJTVR6RDVzMlplRC1VU2R1U2hvclpYTTdkaG1fdjZJcUlOYk1kNFprYWRHT3NoYmpUc01Ud0s3VXNJSUN1eVJ4ZVloLV9TeWR1WFpHbWtndXVGZHRF?oc=5",
+      "publisher": "Vietnam.vn",
+      "date": "29/12/2026"
+    },
+    {
+      "category": "Sciences",
+      "title": "En 2016, des chercheurs ont dévoilé leur cinéma pour mantes religieuses : équipées de lunettes 3D, elles tentaient d’attraper les insectes à l’écran - Science et vie",
+      "description": "En 2016, des chercheurs ont dévoilé leur cinéma pour mantes religieuses : équipées de lunettes 3D, elles tentaient d’attraper les insectes à l’écran Science et vie",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPdVpWMXpzMVhuWV8tcVlZSmxEc1BaN3loNzVnU1lIZVdjUVhWYzBsUUw3bm51bk1xbTZfc1ZwTTV0ZHNfWW1nM3NsTGd1NTFsS25oTkd2SWxUdGhDbTlIT21EZ0txQ0toSnVuUzdmQU1NNktnTVpVMnNGeDRhMXJVNHRkei0wY1RsQWhKUGR3QlZhZEN1WEFoaEhBMkhXUHFqM1htUnJWZGN4M05SV3ZvQU1RVURlWFBpZThuVXM5b1ByMHR4MWlvM20zN2MzdzUyR012NUh6QkoyQ21ZX3RPcG9yZ0U4RmxIcXpKMFNObktIYzdGN01sRWJPSDRHRlBnbHhxelZRNE56ZS14cGxPdTBaZ2ZzeVlFNUxCWEFUeVpsdGlmT1FxSmFBamNib0NnNnpCNllINFdMakVacVE?oc=5",
+      "publisher": "Science et vie",
+      "date": "31/12/2026"
+    },
+    {
       "category": "Géopolitique",
-      "title": "BILAN DE L’ANNÉE 2026 DES RELATIONS INTERNATIONALES : UNE ANNÉE DE RUPTURE ET DE TRANSITION VERS UN NOUVEL ORDRE MONDIAL - la vérité",
-      "description": "BILAN DE L’ANNÉE 2026 DES RELATIONS INTERNATIONALES : UNE ANNÉE DE RUPTURE ET DE TRANSITION VERS UN NOUVEL ORDRE MONDIAL la vérité",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjlqckJGRmhFR19JSUk2cThpcHZUdnRFZjZXajFicW1BeXdrZFotVnozX2l3b0Q5OW1lc3czU19hSkppNV9zTVNMYmJrN0ttTE84cmdia1JlaWRIS0E5Q0QtTnktZ3poUm9VVW8wVzJaa1VZQ2VZeUFsMlhaRmtPZ0hmbkx4YzI5elc1blJJRVdqYld0UmFXUFltZUVzX05IWlVDZjRxUWpua3pJMGdEdUJGSmIzZnFOU1FQNWtCRTh5Q0d1YlAzeW9tYTZWMnZ4VDJfMElHRGQ0QQ?oc=5",
-      "publisher": "la vérité",
-      "date": "25/12/2026"
+      "title": "Impossible de dissocier l'année géopolitique 2026 des décisions de Donald Trump. Le président des Etats-Unis, battu sèchement aux élections de mi-mandat du 3 novembre, a continué de façonner le monde à son image. A charge pour les Européens de payer une partie de l'addition 👉 Retrouvez l'article complet : https://c-de.co/ftfRV - Facebook",
+      "description": "Impossible de dissocier l'année géopolitique 2026 des décisions de Donald Trump. Le président des Etats-Unis, battu sèchement aux élections de mi-mandat du 3 novembre, a continué de façonner le monde à son image. A charge pour les Européens de payer une partie de l'addition 👉 Retrouvez l'article complet : https://c-de.co/ftfRV Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdFktQjhaeWd0OTRoVTdmYmV1UDFkMm05dTdIazBraG5TU2hLT2FWZ3d6X01EQmZIOUdpSWtlQjJScWh6SU0wbWhxVE9Zdml3U094ZzdsOTI1c1FSNGM4MzR3NnNqV0hpMEhSLXlhSWF6NDljRWdteUlCaDJJcDBSbk5ZTmVVNkRwbzZOam9id2N3UkxlMnJRM3hwY3h5S3VudkNJa2ZOLWMyRUhtWEIxaUJ6MlV3MlFsa2NET25zeXJKMTZLLXdXenVCWUpIYURrYTBGM0tHOTMxY0hnbkN1T1VWVlYwVkE?oc=5",
+      "publisher": "Facebook",
+      "date": "31/12/2026"
     },
     {
       "category": "Géopolitique",
